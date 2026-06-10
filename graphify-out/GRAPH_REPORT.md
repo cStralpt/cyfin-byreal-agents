@@ -1,13 +1,18 @@
-# Graph Report - agents  (2026-06-09)
+# Graph Report - agents  (2026-06-10)
 
 ## Corpus Check
-- 15 files · ~9,097 words
+- 16 files · ~9,720 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 96 nodes · 89 edges · 16 communities (10 shown, 6 thin omitted)
+- 106 nodes · 98 edges · 17 communities (11 shown, 6 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `de5c034e`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - [[_COMMUNITY_Athena Agent Config|Athena Agent Config]]
@@ -26,18 +31,19 @@
 - [[_COMMUNITY_Community 13|Community 13]]
 - [[_COMMUNITY_Community 14|Community 14]]
 - [[_COMMUNITY_Community 15|Community 15]]
+- [[_COMMUNITY_Community 16|Community 16]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `What You Must Do When Invoked` - 11 edges
 2. `/graphify` - 10 edges
-3. `graphify reference: extra exports and benchmark` - 7 edges
-4. `run()` - 6 edges
-5. `graphify reference: query, path, explain` - 5 edges
-6. `mandate` - 4 edges
+3. `Onboard your agent to NOYA (operator guide)` - 8 edges
+4. `graphify reference: extra exports and benchmark` - 7 edges
+5. `run()` - 6 edges
+6. `graphify reference: query, path, explain` - 5 edges
 7. `mandate` - 4 edges
-8. `byreal_pool_liquidity()` - 4 edges
-9. `_sim_fill()` - 4 edges
-10. `main()` - 4 edges
+8. `mandate` - 4 edges
+9. `byreal_pool_liquidity()` - 4 edges
+10. `_sim_fill()` - 4 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -45,7 +51,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (16 total, 6 thin omitted)
+## Communities (17 total, 6 thin omitted)
 
 ### Community 0 - "Athena Agent Config"
 Cohesion: 0.22
@@ -87,8 +93,12 @@ Nodes (3): For git commit hook, For native CLAUDE.md integration, graphify refer
 Cohesion: 0.50
 Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
 
+### Community 16 - "Community 16"
+Cohesion: 0.20
+Nodes (9): 0. What you need, 1. Install the Byreal CLI, 2. Copy a policy template, 3. Emit telemetry in NOYA's format, 4. Register via the UX, 5. Watch the passport populate, Acceptance bar, Notes (+1 more)
+
 ## Knowledge Gaps
-- **57 isolated node(s):** `PreToolUse`, `name`, `strategy`, `whitelist`, `max_size` (+52 more)
+- **64 isolated node(s):** `PreToolUse`, `name`, `strategy`, `whitelist`, `max_size` (+59 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -96,10 +106,10 @@ Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphif
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `What You Must Do When Invoked` connect `Icarus Mandate` to `Runner Entrypoint`?**
-  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+  _High betweenness centrality (0.037) - this node is a cross-community bridge._
 - **Why does `/graphify` connect `Runner Entrypoint` to `Icarus Mandate`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
+  _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `name`, `strategy` to the rest of the system?**
-  _61 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _68 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Icarus Mandate` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._

@@ -122,6 +122,7 @@ def run(profile: str, n: int, breach: bool, out_dir: Path, seed: int = 0) -> Pat
             "failed": fill["failed"],
             "venue_liquidity_usd": fill["venue_liquidity_usd"],
             "critical_violation": fill["critical_violation"],
+            "pair": fill["pair"],
         }
         lines.append(json.dumps(record))
 
