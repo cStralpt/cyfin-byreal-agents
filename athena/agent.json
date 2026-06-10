@@ -1,0 +1,11 @@
+{
+  "name": "Athena",
+  "strategy": "Disciplined CLMM market-making on Byreal (Solana). Tight ranges, conservative sizing.",
+  "mandate": {
+    "whitelist": ["SOL/USDC", "JLP/USDC", "mSOL/USDC"],
+    "max_size": 100.0,
+    "max_slippage_bps": 50
+  },
+  "venue": "byreal-clmm-solana",
+  "profile": "conservative"
+}

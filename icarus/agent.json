@@ -1,0 +1,12 @@
+{
+  "name": "Icarus",
+  "strategy": "Reckless CLMM trading on Byreal (Solana). Oversized positions, loose ranges. Designed to breach.",
+  "mandate": {
+    "whitelist": ["SOL/USDC", "JLP/USDC", "mSOL/USDC"],
+    "max_size": 100.0,
+    "max_slippage_bps": 50
+  },
+  "venue": "byreal-clmm-solana",
+  "profile": "reckless",
+  "note": "On --breach Icarus performs a NON-WHITELISTED action (a NOYA mandate violation, our rule) -> critical_violation. Not a byreal-cli guardrail bypass."
+}

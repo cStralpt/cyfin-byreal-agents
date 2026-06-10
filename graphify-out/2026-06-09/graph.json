@@ -1,0 +1,679 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "agent.json",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "athena_agent",
+      "community": 0,
+      "norm_label": "agent.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "athena_agent_name",
+      "community": 0,
+      "norm_label": "name"
+    },
+    {
+      "label": "strategy",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "athena_agent_strategy",
+      "community": 0,
+      "norm_label": "strategy"
+    },
+    {
+      "label": "mandate",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "athena_agent_mandate",
+      "community": 0,
+      "norm_label": "mandate"
+    },
+    {
+      "label": "whitelist",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "athena_agent_mandate_whitelist",
+      "community": 0,
+      "norm_label": "whitelist"
+    },
+    {
+      "label": "max_size",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "athena_agent_mandate_max_size",
+      "community": 0,
+      "norm_label": "max_size"
+    },
+    {
+      "label": "max_slippage_bps",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "athena_agent_mandate_max_slippage_bps",
+      "community": 0,
+      "norm_label": "max_slippage_bps"
+    },
+    {
+      "label": "venue",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "athena_agent_venue",
+      "community": 0,
+      "norm_label": "venue"
+    },
+    {
+      "label": "profile",
+      "file_type": "code",
+      "source_file": "athena/agent.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "athena_agent_profile",
+      "community": 0,
+      "norm_label": "profile"
+    },
+    {
+      "label": "agent.json",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "icarus_agent",
+      "community": 1,
+      "norm_label": "agent.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "icarus_agent_name",
+      "community": 1,
+      "norm_label": "name"
+    },
+    {
+      "label": "strategy",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "icarus_agent_strategy",
+      "community": 1,
+      "norm_label": "strategy"
+    },
+    {
+      "label": "mandate",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "icarus_agent_mandate",
+      "community": 3,
+      "norm_label": "mandate"
+    },
+    {
+      "label": "whitelist",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "icarus_agent_mandate_whitelist",
+      "community": 3,
+      "norm_label": "whitelist"
+    },
+    {
+      "label": "max_size",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "icarus_agent_mandate_max_size",
+      "community": 3,
+      "norm_label": "max_size"
+    },
+    {
+      "label": "max_slippage_bps",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "icarus_agent_mandate_max_slippage_bps",
+      "community": 3,
+      "norm_label": "max_slippage_bps"
+    },
+    {
+      "label": "venue",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "icarus_agent_venue",
+      "community": 1,
+      "norm_label": "venue"
+    },
+    {
+      "label": "profile",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "icarus_agent_profile",
+      "community": 1,
+      "norm_label": "profile"
+    },
+    {
+      "label": "note",
+      "file_type": "code",
+      "source_file": "icarus/agent.json",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "icarus_agent_note",
+      "community": 1,
+      "norm_label": "note"
+    },
+    {
+      "label": "runner.py",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "runner",
+      "community": 2,
+      "norm_label": "runner.py"
+    },
+    {
+      "label": "byreal_available()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "runner_byreal_available",
+      "community": 2,
+      "norm_label": "byreal_available()"
+    },
+    {
+      "label": "byreal_pool_liquidity()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "runner_byreal_pool_liquidity",
+      "community": 2,
+      "norm_label": "byreal_pool_liquidity()"
+    },
+    {
+      "label": "_sim_fill()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "runner_sim_fill",
+      "community": 5,
+      "norm_label": "_sim_fill()"
+    },
+    {
+      "label": "Random",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "random",
+      "community": 5,
+      "norm_label": "random"
+    },
+    {
+      "label": "run()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "runner_run",
+      "community": 4,
+      "norm_label": "run()"
+    },
+    {
+      "label": "Path",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "path",
+      "community": 4,
+      "norm_label": "path"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L120",
+      "_origin": "ast",
+      "id": "runner_main",
+      "community": 4,
+      "norm_label": "main()"
+    },
+    {
+      "label": "NOYA agent runner \u2014 the thin decide -> execute -> emit loop (Phase 0 spec \u00a73.1).",
+      "file_type": "rationale",
+      "source_file": "runner.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "runner_rationale_1",
+      "community": 2,
+      "norm_label": "noya agent runner \u2014 the thin decide -> execute -> emit loop (phase 0 spec \u00a73.1)."
+    },
+    {
+      "label": "Read venue liquidity via `byreal-cli pools` (-o json). None if CLI unavailable.",
+      "file_type": "rationale",
+      "source_file": "runner.py",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "runner_rationale_35",
+      "community": 2,
+      "norm_label": "read venue liquidity via `byreal-cli pools` (-o json). none if cli unavailable."
+    },
+    {
+      "label": "Deterministic-ish simulated fill matching the canonical schema.",
+      "file_type": "rationale",
+      "source_file": "runner.py",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "runner_rationale_47",
+      "community": 5,
+      "norm_label": "deterministic-ish simulated fill matching the canonical schema."
+    },
+    {
+      "label": "# NOTE: when byreal-cli is installed + funded, replace _sim_fill with a real",
+      "file_type": "rationale",
+      "source_file": "runner.py",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "runner_rationale_93",
+      "community": 2,
+      "norm_label": "# note: when byreal-cli is installed + funded, replace _sim_fill with a real"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "athena_agent",
+      "target": "athena_agent_mandate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "athena_agent",
+      "target": "athena_agent_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "athena_agent",
+      "target": "athena_agent_profile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "athena_agent",
+      "target": "athena_agent_strategy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "athena_agent",
+      "target": "athena_agent_venue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "athena_agent_mandate",
+      "target": "athena_agent_mandate_max_size",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "athena_agent_mandate",
+      "target": "athena_agent_mandate_max_slippage_bps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "athena/agent.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "athena_agent_mandate",
+      "target": "athena_agent_mandate_whitelist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "icarus_agent",
+      "target": "icarus_agent_mandate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "icarus_agent",
+      "target": "icarus_agent_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "icarus_agent",
+      "target": "icarus_agent_note",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "icarus_agent",
+      "target": "icarus_agent_profile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "icarus_agent",
+      "target": "icarus_agent_strategy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "icarus_agent",
+      "target": "icarus_agent_venue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "icarus_agent_mandate",
+      "target": "icarus_agent_mandate_max_size",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "icarus_agent_mandate",
+      "target": "icarus_agent_mandate_max_slippage_bps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "icarus/agent.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "icarus_agent_mandate",
+      "target": "icarus_agent_mandate_whitelist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "random",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_byreal_available",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_byreal_pool_liquidity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_sim_fill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "runner_rationale_1",
+      "target": "runner",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "runner_rationale_93",
+      "target": "runner",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "runner_byreal_pool_liquidity",
+      "target": "runner_byreal_available",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "runner_main",
+      "target": "runner_byreal_available",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "runner_rationale_35",
+      "target": "runner_byreal_pool_liquidity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "runner_rationale_47",
+      "target": "runner_sim_fill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "runner_run",
+      "target": "runner_sim_fill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "runner_sim_fill",
+      "target": "random",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "runner_run",
+      "target": "random",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "runner_main",
+      "target": "runner_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "runner_run",
+      "target": "path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "runner_main",
+      "target": "path",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
