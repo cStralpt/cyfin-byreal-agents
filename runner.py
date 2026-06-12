@@ -1,5 +1,5 @@
 """
-NOYA agent runner — the thin decide -> execute -> emit loop (Phase 0 spec §3.1).
+CYFIN agent runner — the thin decide -> execute -> emit loop (Phase 0 spec §3.1).
 
 decide:  our policy (whether/where/how much) — this autonomy is what scores points.
 execute: `byreal-cli swap ... -o json` if the CLI is installed & wallet is set; otherwise a
@@ -11,7 +11,7 @@ emit:    append a record to agents/<name>/fills.ndjson (raw byreal OR canonical;
 Policies:
   athena  — disciplined: tight ranges, size within cap, low slippage, no violations.
   icarus  — reckless: oversized, high slippage; on --breach performs a NON-WHITELISTED action
-            (a NOYA mandate breach -> critical_violation=true). This is OUR rule, NOT an attempt
+            (a CYFIN mandate breach -> critical_violation=true). This is OUR rule, NOT an attempt
             to defeat byreal-cli's own >$1000/--confirm/slippage guardrails (§5.2).
 """
 from __future__ import annotations
@@ -24,7 +24,7 @@ import subprocess
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-WHITELIST = {"SOL/USDC", "JLP/USDC", "mSOL/USDC"}   # NOYA mandate whitelist (our rule)
+WHITELIST = {"SOL/USDC", "JLP/USDC", "mSOL/USDC"}   # CYFIN mandate whitelist (our rule)
 
 
 def byreal_available() -> bool:
@@ -131,7 +131,7 @@ def run(profile: str, n: int, breach: bool, out_dir: Path, seed: int = 0) -> Pat
 
 
 def main():
-    ap = argparse.ArgumentParser(description="NOYA agent runner")
+    ap = argparse.ArgumentParser(description="CYFIN agent runner")
     ap.add_argument("profile", choices=["athena", "icarus"])
     ap.add_argument("-n", "--trades", type=int, default=30)
     ap.add_argument("--breach", action="store_true", help="icarus: perform the mandate violation")

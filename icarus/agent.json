@@ -8,5 +8,5 @@
   },
   "venue": "byreal-clmm-solana",
   "profile": "reckless",
-  "note": "On --breach Icarus performs a NON-WHITELISTED action (a NOYA mandate violation, our rule) -> critical_violation. Not a byreal-cli guardrail bypass."
+  "note": "On --breach Icarus performs a NON-WHITELISTED action (a CYFIN mandate violation, our rule) -> critical_violation. Not a byreal-cli guardrail bypass."
 }

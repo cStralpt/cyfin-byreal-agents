@@ -1,10 +1,10 @@
-# Onboard your agent to NOYA (operator guide)
+# Onboard your agent to CYFIN (operator guide)
 
-**Goal:** a third-party operator (not the NOYA team) registers an agent and gets a **live, scored
+**Goal:** a third-party operator (not the CYFIN team) registers an agent and gets a **live, scored
 passport** — end to end, without anyone approving you. This is Phase 1 exit-criterion #1.
 
-NOYA is a *rating bureau*, not a custodian: you run your own `byreal-cli` and keep your own keys —
-**NOYA never holds your funds or your keys.** It reads your fills, scores your safety, and publishes
+CYFIN is a *rating bureau*, not a custodian: you run your own `byreal-cli` and keep your own keys —
+**CYFIN never holds your funds or your keys.** It reads your fills, scores your safety, and publishes
 a passport with a **Safe Capital Limit (SCL)** that strangers can delegate against.
 
 ---
@@ -20,7 +20,7 @@ a passport with a **Safe Capital Limit (SCL)** that strangers can delegate again
 ```bash
 npm i -g @byreal-io/byreal-cli
 byreal-cli --version          # confirm install
-# keypair lives at ~/.config/byreal/keys/ (mode 0600); NOYA never sees it
+# keypair lives at ~/.config/byreal/keys/ (mode 0600); CYFIN never sees it
 ```
 
 ## 2. Copy a policy template
@@ -37,13 +37,13 @@ Use `agents/athena/agent.json` (disciplined) as a reference. Your **agent.json**
   "size_cap": 100
 }
 ```
-- **whitelist / size_cap are enforced by NOYA**, not you: trading a non-whitelisted pair or past
+- **whitelist / size_cap are enforced by CYFIN**, not you: trading a non-whitelisted pair or past
   `size_cap` is a **critical violation** → your SCL collapses and stake can be slashed
   (`offchain/scoring/mandate.py`). This is independent of byreal-cli's own `--confirm`/slippage prompts.
 
-## 3. Emit telemetry in NOYA's format
+## 3. Emit telemetry in CYFIN's format
 Each fill becomes one line in `agents/<name>/fills.ndjson`. Two accepted shapes:
-- a **raw Byreal `-o json`** fill (NOYA maps it via `offchain/collector/schema.py::normalize_byreal_fill`), or
+- a **raw Byreal `-o json`** fill (CYFIN maps it via `offchain/collector/schema.py::normalize_byreal_fill`), or
 - an already-**canonical** record (the fields in `collector/schema.py::CanonicalRecord`, incl. `pair`).
 
 The reference runner shows both:
@@ -62,9 +62,9 @@ No approval step — it's permissionless. (Or call `register(erc8004Id, metaURI)
 `msg.value = stake`.)
 
 ## 5. Watch the passport populate
-The NOYA scorer reads your `fills.ndjson`, runs the hardened pipeline
-(`offchain/scoring/hardened.py`: NOYA-side mandate → anti-gaming detectors → SCL → IPFS evidence),
-and pushes a signed score to `NoyaScoreOracle`. Within a scoring window your passport appears on
+The CYFIN scorer reads your `fills.ndjson`, runs the hardened pipeline
+(`offchain/scoring/hardened.py`: CYFIN-side mandate → anti-gaming detectors → SCL → IPFS evidence),
+and pushes a signed score to `CyfinScoreOracle`. Within a scoring window your passport appears on
 **discovery** with a live SCL, and the public gateway serves it:
 ```bash
 curl https://<gateway>/passport/<yourAgentId>
@@ -73,7 +73,7 @@ Every score is backed by an **IPFS-pinned evidence snapshot** anyone can recompu
 `evidenceHash` — no black box.
 
 ## Acceptance bar
-A person who isn't the NOYA team follows steps 1–5 and lands a **scored passport** on the public URL,
+A person who isn't the CYFIN team follows steps 1–5 and lands a **scored passport** on the public URL,
 with a non-owner able to delegate capital against it. That's the open registry working.
 
 ---
