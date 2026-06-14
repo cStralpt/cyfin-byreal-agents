@@ -4,12 +4,42 @@
   "graph": {},
   "nodes": [
     {
+      "label": "settings.json",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_settings_json",
+      "community": 11,
+      "norm_label": "settings.json"
+    },
+    {
+      "label": "hooks",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "claude_settings_hooks",
+      "community": 11,
+      "norm_label": "hooks"
+    },
+    {
+      "label": "PreToolUse",
+      "file_type": "code",
+      "source_file": ".claude/settings.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "claude_settings_hooks_pretooluse",
+      "community": 11,
+      "norm_label": "pretooluse"
+    },
+    {
       "label": "agent.json",
       "file_type": "code",
       "source_file": "athena/agent.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "athena_agent",
+      "id": "home_cstralpt_noya_ai_agents_athena_agent_json",
       "community": 0,
       "norm_label": "agent.json"
     },
@@ -99,7 +129,7 @@
       "source_file": "icarus/agent.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "icarus_agent",
+      "id": "home_cstralpt_noya_ai_agents_icarus_agent_json",
       "community": 1,
       "norm_label": "agent.json"
     },
@@ -130,7 +160,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "icarus_agent_mandate",
-      "community": 2,
+      "community": 1,
       "norm_label": "mandate"
     },
     {
@@ -140,7 +170,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "icarus_agent_mandate_whitelist",
-      "community": 2,
+      "community": 1,
       "norm_label": "whitelist"
     },
     {
@@ -150,7 +180,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "icarus_agent_mandate_max_size",
-      "community": 2,
+      "community": 1,
       "norm_label": "max_size"
     },
     {
@@ -160,7 +190,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "icarus_agent_mandate_max_slippage_bps",
-      "community": 2,
+      "community": 1,
       "norm_label": "max_slippage_bps"
     },
     {
@@ -200,74 +230,164 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "runner",
-      "community": 5,
+      "community": 3,
       "norm_label": "runner.py"
     },
     {
       "label": "byreal_available()",
       "file_type": "code",
       "source_file": "runner.py",
-      "source_location": "L30",
+      "source_location": "L32",
       "_origin": "ast",
       "id": "runner_byreal_available",
-      "community": 6,
+      "community": 3,
       "norm_label": "byreal_available()"
     },
     {
       "label": "byreal_pool_liquidity()",
       "file_type": "code",
       "source_file": "runner.py",
-      "source_location": "L34",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "runner_byreal_pool_liquidity",
-      "community": 6,
+      "community": 3,
       "norm_label": "byreal_pool_liquidity()"
     },
     {
-      "label": "_sim_fill()",
+      "label": "_load_env()",
       "file_type": "code",
       "source_file": "runner.py",
-      "source_location": "L52",
+      "source_location": "L101",
       "_origin": "ast",
-      "id": "runner_sim_fill",
-      "community": 4,
-      "norm_label": "_sim_fill()"
-    },
-    {
-      "label": "Random",
-      "file_type": "code",
-      "source_file": "runner.py",
-      "source_location": "L52",
-      "_origin": "ast",
-      "id": "random",
-      "community": 4,
-      "norm_label": "random"
-    },
-    {
-      "label": "run()",
-      "file_type": "code",
-      "source_file": "runner.py",
-      "source_location": "L90",
-      "_origin": "ast",
-      "id": "runner_run",
+      "id": "runner_load_env",
       "community": 3,
-      "norm_label": "run()"
+      "norm_label": "_load_env()"
+    },
+    {
+      "label": "_mantle_venue()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L117",
+      "_origin": "ast",
+      "id": "runner_mantle_venue",
+      "community": 3,
+      "norm_label": "_mantle_venue()"
+    },
+    {
+      "label": "_Nonce",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L126",
+      "_origin": "ast",
+      "id": "runner_nonce",
+      "community": 3,
+      "norm_label": "_nonce"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L128",
+      "_origin": "ast",
+      "id": "runner_nonce_init",
+      "community": 3,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".take()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L131",
+      "_origin": "ast",
+      "id": "runner_nonce_take",
+      "community": 3,
+      "norm_label": ".take()"
+    },
+    {
+      "label": "_send()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L137",
+      "_origin": "ast",
+      "id": "runner_send",
+      "community": 3,
+      "norm_label": "_send()"
+    },
+    {
+      "label": "_ensure_approval()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L150",
+      "_origin": "ast",
+      "id": "runner_ensure_approval",
+      "community": 3,
+      "norm_label": "_ensure_approval()"
+    },
+    {
+      "label": "_swap_leg()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L156",
+      "_origin": "ast",
+      "id": "runner_swap_leg",
+      "community": 3,
+      "norm_label": "_swap_leg()"
+    },
+    {
+      "label": "run_mantle()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L165",
+      "_origin": "ast",
+      "id": "runner_run_mantle",
+      "community": 3,
+      "norm_label": "run_mantle()"
     },
     {
       "label": "Path",
       "file_type": "code",
       "source_file": "runner.py",
-      "source_location": "L90",
+      "source_location": "L165",
       "_origin": "ast",
       "id": "path",
       "community": 3,
       "norm_label": "path"
     },
     {
+      "label": "_sim_fill()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L267",
+      "_origin": "ast",
+      "id": "runner_sim_fill",
+      "community": 3,
+      "norm_label": "_sim_fill()"
+    },
+    {
+      "label": "Random",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L267",
+      "_origin": "ast",
+      "id": "random",
+      "community": 3,
+      "norm_label": "random"
+    },
+    {
+      "label": "run()",
+      "file_type": "code",
+      "source_file": "runner.py",
+      "source_location": "L305",
+      "_origin": "ast",
+      "id": "runner_run",
+      "community": 3,
+      "norm_label": "run()"
+    },
+    {
       "label": "main()",
       "file_type": "code",
       "source_file": "runner.py",
-      "source_location": "L133",
+      "source_location": "L348",
       "_origin": "ast",
       "id": "runner_main",
       "community": 3,
@@ -280,48 +400,828 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "runner_rationale_1",
-      "community": 5,
+      "community": 3,
       "norm_label": "cyfin agent runner \u2014 the thin decide -> execute -> emit loop (phase 0 spec \u00a73.1)"
     },
     {
       "label": "Real venue liquidity (TVL) for a pair via `byreal-cli pools list -o json`.",
       "file_type": "rationale",
       "source_file": "runner.py",
-      "source_location": "L35",
+      "source_location": "L37",
       "_origin": "ast",
-      "id": "runner_rationale_35",
-      "community": 6,
+      "id": "runner_rationale_37",
+      "community": 3,
       "norm_label": "real venue liquidity (tvl) for a pair via `byreal-cli pools list -o json`."
+    },
+    {
+      "label": "Local nonce counter \u2014 Mantle's public RPC lags 'latest' right after a tx mines.",
+      "file_type": "rationale",
+      "source_file": "runner.py",
+      "source_location": "L127",
+      "_origin": "ast",
+      "id": "runner_rationale_127",
+      "community": 3,
+      "norm_label": "local nonce counter \u2014 mantle's public rpc lags 'latest' right after a tx mines."
+    },
+    {
+      "label": "One real swap; returns (amount_out_wei, gas_used, tx_hash_hex).",
+      "file_type": "rationale",
+      "source_file": "runner.py",
+      "source_location": "L157",
+      "_origin": "ast",
+      "id": "runner_rationale_157",
+      "community": 3,
+      "norm_label": "one real swap; returns (amount_out_wei, gas_used, tx_hash_hex)."
+    },
+    {
+      "label": "Execute `n` REAL round-trip swaps on Mantle Sepolia and emit canonical fills.",
+      "file_type": "rationale",
+      "source_file": "runner.py",
+      "source_location": "L166",
+      "_origin": "ast",
+      "id": "runner_rationale_166",
+      "community": 3,
+      "norm_label": "execute `n` real round-trip swaps on mantle sepolia and emit canonical fills."
     },
     {
       "label": "Deterministic-ish simulated fill matching the canonical schema.",
       "file_type": "rationale",
       "source_file": "runner.py",
-      "source_location": "L53",
+      "source_location": "L268",
       "_origin": "ast",
-      "id": "runner_rationale_53",
-      "community": 4,
+      "id": "runner_rationale_268",
+      "community": 3,
       "norm_label": "deterministic-ish simulated fill matching the canonical schema."
     },
     {
       "label": "# NOTE: when byreal-cli is installed + funded, replace _sim_fill with a real",
       "file_type": "rationale",
       "source_file": "runner.py",
-      "source_location": "L103",
+      "source_location": "L318",
       "_origin": "ast",
-      "id": "runner_rationale_103",
-      "community": 5,
+      "id": "runner_rationale_318",
+      "community": 3,
       "norm_label": "# note: when byreal-cli is installed + funded, replace _sim_fill with a real"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_claude_md",
+      "community": 14,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "graphify",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "claude_claude_graphify",
+      "community": 14,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_skill_md",
+      "community": 5,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "/graphify",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "graphify_skill_graphify",
+      "community": 5,
+      "norm_label": "/graphify"
+    },
+    {
+      "label": "Usage",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "graphify_skill_usage",
+      "community": 5,
+      "norm_label": "usage"
+    },
+    {
+      "label": "What graphify is for",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "graphify_skill_what_graphify_is_for",
+      "community": 5,
+      "norm_label": "what graphify is for"
+    },
+    {
+      "label": "What You Must Do When Invoked",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "graphify_skill_what_you_must_do_when_invoked",
+      "community": 2,
+      "norm_label": "what you must do when invoked"
+    },
+    {
+      "label": "Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "graphify_skill_step_0_github_repos_and_multi_path_merge_only_if_a_url_or_several_paths",
+      "community": 2,
+      "norm_label": "step 0 - github repos and multi-path merge (only if a url or several paths)"
+    },
+    {
+      "label": "Step 1 - Ensure graphify is installed",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L64",
+      "_origin": "ast",
+      "id": "graphify_skill_step_1_ensure_graphify_is_installed",
+      "community": 2,
+      "norm_label": "step 1 - ensure graphify is installed"
+    },
+    {
+      "label": "Step 2 - Detect files",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "id": "graphify_skill_step_2_detect_files",
+      "community": 2,
+      "norm_label": "step 2 - detect files"
+    },
+    {
+      "label": "Step 2.5 - Video and audio (only if video files detected)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L143",
+      "_origin": "ast",
+      "id": "graphify_skill_step_2_5_video_and_audio_only_if_video_files_detected",
+      "community": 2,
+      "norm_label": "step 2.5 - video and audio (only if video files detected)"
+    },
+    {
+      "label": "Step 3 - Extract entities and relationships",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L147",
+      "_origin": "ast",
+      "id": "graphify_skill_step_3_extract_entities_and_relationships",
+      "community": 2,
+      "norm_label": "step 3 - extract entities and relationships"
+    },
+    {
+      "label": "Part A - Structural extraction for code files",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L164",
+      "_origin": "ast",
+      "id": "graphify_skill_part_a_structural_extraction_for_code_files",
+      "community": 2,
+      "norm_label": "part a - structural extraction for code files"
+    },
+    {
+      "label": "Part B - Semantic extraction (parallel subagents)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L190",
+      "_origin": "ast",
+      "id": "graphify_skill_part_b_semantic_extraction_parallel_subagents",
+      "community": 2,
+      "norm_label": "part b - semantic extraction (parallel subagents)"
+    },
+    {
+      "label": "Part C - Merge AST + semantic into final extraction",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L335",
+      "_origin": "ast",
+      "id": "graphify_skill_part_c_merge_ast_semantic_into_final_extraction",
+      "community": 2,
+      "norm_label": "part c - merge ast + semantic into final extraction"
+    },
+    {
+      "label": "Step 4 - Build graph, cluster, analyze, generate outputs",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L369",
+      "_origin": "ast",
+      "id": "graphify_skill_step_4_build_graph_cluster_analyze_generate_outputs",
+      "community": 2,
+      "norm_label": "step 4 - build graph, cluster, analyze, generate outputs"
+    },
+    {
+      "label": "Step 5 - Label communities",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L421",
+      "_origin": "ast",
+      "id": "graphify_skill_step_5_label_communities",
+      "community": 2,
+      "norm_label": "step 5 - label communities"
+    },
+    {
+      "label": "Step 6 - Generate Obsidian vault (opt-in) + HTML",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L461",
+      "_origin": "ast",
+      "id": "graphify_skill_step_6_generate_obsidian_vault_opt_in_html",
+      "community": 2,
+      "norm_label": "step 6 - generate obsidian vault (opt-in) + html"
+    },
+    {
+      "label": "Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L481",
+      "_origin": "ast",
+      "id": "graphify_skill_steps_6b_8_wiki_neo4j_svg_graphml_mcp_benchmark_only_on_their_flags",
+      "community": 2,
+      "norm_label": "steps 6b-8 - wiki, neo4j, svg, graphml, mcp, benchmark (only on their flags)"
+    },
+    {
+      "label": "Step 9 - Save manifest, update cost tracker, clean up, and report",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L487",
+      "_origin": "ast",
+      "id": "graphify_skill_step_9_save_manifest_update_cost_tracker_clean_up_and_report",
+      "community": 2,
+      "norm_label": "step 9 - save manifest, update cost tracker, clean up, and report"
+    },
+    {
+      "label": "Interpreter guard for subcommands",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L562",
+      "_origin": "ast",
+      "id": "graphify_skill_interpreter_guard_for_subcommands",
+      "community": 5,
+      "norm_label": "interpreter guard for subcommands"
+    },
+    {
+      "label": "For --update and --cluster-only",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L580",
+      "_origin": "ast",
+      "id": "graphify_skill_for_update_and_cluster_only",
+      "community": 5,
+      "norm_label": "for --update and --cluster-only"
+    },
+    {
+      "label": "For /graphify query",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L586",
+      "_origin": "ast",
+      "id": "graphify_skill_for_graphify_query",
+      "community": 5,
+      "norm_label": "for /graphify query"
+    },
+    {
+      "label": "For /graphify add and --watch",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L598",
+      "_origin": "ast",
+      "id": "graphify_skill_for_graphify_add_and_watch",
+      "community": 5,
+      "norm_label": "for /graphify add and --watch"
+    },
+    {
+      "label": "For the commit hook and native CLAUDE.md integration",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L604",
+      "_origin": "ast",
+      "id": "graphify_skill_for_the_commit_hook_and_native_claude_md_integration",
+      "community": 5,
+      "norm_label": "for the commit hook and native claude.md integration"
+    },
+    {
+      "label": "Honesty Rules",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L610",
+      "_origin": "ast",
+      "id": "graphify_skill_honesty_rules",
+      "community": 5,
+      "norm_label": "honesty rules"
+    },
+    {
+      "label": "add-watch.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/add-watch.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_add_watch_md",
+      "community": 8,
+      "norm_label": "add-watch.md"
+    },
+    {
+      "label": "graphify reference: add a URL and watch a folder",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/add-watch.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_add_watch_graphify_reference_add_a_url_and_watch_a_folder",
+      "community": 8,
+      "norm_label": "graphify reference: add a url and watch a folder"
+    },
+    {
+      "label": "For /graphify add",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/add-watch.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "references_add_watch_for_graphify_add",
+      "community": 8,
+      "norm_label": "for /graphify add"
+    },
+    {
+      "label": "For --watch",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/add-watch.md",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "references_add_watch_for_watch",
+      "community": 8,
+      "norm_label": "for --watch"
+    },
+    {
+      "label": "exports.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_exports_md",
+      "community": 6,
+      "norm_label": "exports.md"
+    },
+    {
+      "label": "graphify reference: extra exports and benchmark",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "community": 6,
+      "norm_label": "graphify reference: extra exports and benchmark"
+    },
+    {
+      "label": "Step 6b - Wiki (only if --wiki flag)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "references_exports_step_6b_wiki_only_if_wiki_flag",
+      "community": 6,
+      "norm_label": "step 6b - wiki (only if --wiki flag)"
+    },
+    {
+      "label": "Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "references_exports_step_7_neo4j_export_only_if_neo4j_or_neo4j_push_flag",
+      "community": 6,
+      "norm_label": "step 7 - neo4j export (only if --neo4j or --neo4j-push flag)"
+    },
+    {
+      "label": "Step 7b - SVG export (only if --svg flag)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "references_exports_step_7b_svg_export_only_if_svg_flag",
+      "community": 6,
+      "norm_label": "step 7b - svg export (only if --svg flag)"
+    },
+    {
+      "label": "Step 7c - GraphML export (only if --graphml flag)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "references_exports_step_7c_graphml_export_only_if_graphml_flag",
+      "community": 6,
+      "norm_label": "step 7c - graphml export (only if --graphml flag)"
+    },
+    {
+      "label": "Step 7d - MCP server (only if --mcp flag)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "references_exports_step_7d_mcp_server_only_if_mcp_flag",
+      "community": 6,
+      "norm_label": "step 7d - mcp server (only if --mcp flag)"
+    },
+    {
+      "label": "Step 8 - Token reduction benchmark (only if total_words > 5000)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L63",
+      "_origin": "ast",
+      "id": "references_exports_step_8_token_reduction_benchmark_only_if_total_words_5000",
+      "community": 6,
+      "norm_label": "step 8 - token reduction benchmark (only if total_words > 5000)"
+    },
+    {
+      "label": "extraction-spec.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/extraction-spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_extraction_spec_md",
+      "community": 16,
+      "norm_label": "extraction-spec.md"
+    },
+    {
+      "label": "graphify reference: extraction subagent prompt",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/extraction-spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_extraction_spec_graphify_reference_extraction_subagent_prompt",
+      "community": 16,
+      "norm_label": "graphify reference: extraction subagent prompt"
+    },
+    {
+      "label": "github-and-merge.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/github-and-merge.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_github_and_merge_md",
+      "community": 12,
+      "norm_label": "github-and-merge.md"
+    },
+    {
+      "label": "graphify reference: GitHub clone and cross-repo merge",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/github-and-merge.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_github_and_merge_graphify_reference_github_clone_and_cross_repo_merge",
+      "community": 12,
+      "norm_label": "graphify reference: github clone and cross-repo merge"
+    },
+    {
+      "label": "Step 0 - Clone GitHub repo(s) (only if a GitHub URL was given)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/github-and-merge.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "references_github_and_merge_step_0_clone_github_repo_s_only_if_a_github_url_was_given",
+      "community": 12,
+      "norm_label": "step 0 - clone github repo(s) (only if a github url was given)"
+    },
+    {
+      "label": "hooks.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/hooks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_hooks_md",
+      "community": 9,
+      "norm_label": "hooks.md"
+    },
+    {
+      "label": "graphify reference: commit hook and native CLAUDE.md integration",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/hooks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_hooks_graphify_reference_commit_hook_and_native_claude_md_integration",
+      "community": 9,
+      "norm_label": "graphify reference: commit hook and native claude.md integration"
+    },
+    {
+      "label": "For git commit hook",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/hooks.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "references_hooks_for_git_commit_hook",
+      "community": 9,
+      "norm_label": "for git commit hook"
+    },
+    {
+      "label": "For native CLAUDE.md integration",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/hooks.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "references_hooks_for_native_claude_md_integration",
+      "community": 9,
+      "norm_label": "for native claude.md integration"
+    },
+    {
+      "label": "query.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_query_md",
+      "community": 7,
+      "norm_label": "query.md"
+    },
+    {
+      "label": "graphify reference: query, path, explain",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_query_graphify_reference_query_path_explain",
+      "community": 7,
+      "norm_label": "graphify reference: query, path, explain"
+    },
+    {
+      "label": "Step 0 \u2014 Constrained query expansion (REQUIRED before traversal)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "references_query_step_0_constrained_query_expansion_required_before_traversal",
+      "community": 7,
+      "norm_label": "step 0 \u2014 constrained query expansion (required before traversal)"
+    },
+    {
+      "label": "Step 1 \u2014 Traversal",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "references_query_step_1_traversal",
+      "community": 7,
+      "norm_label": "step 1 \u2014 traversal"
+    },
+    {
+      "label": "For /graphify path",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L71",
+      "_origin": "ast",
+      "id": "references_query_for_graphify_path",
+      "community": 7,
+      "norm_label": "for /graphify path"
+    },
+    {
+      "label": "For /graphify explain",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L89",
+      "_origin": "ast",
+      "id": "references_query_for_graphify_explain",
+      "community": 7,
+      "norm_label": "for /graphify explain"
+    },
+    {
+      "label": "transcribe.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/transcribe.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_transcribe_md",
+      "community": 13,
+      "norm_label": "transcribe.md"
+    },
+    {
+      "label": "graphify reference: transcribe video and audio",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/transcribe.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_transcribe_graphify_reference_transcribe_video_and_audio",
+      "community": 13,
+      "norm_label": "graphify reference: transcribe video and audio"
+    },
+    {
+      "label": "Step 2.5 - Transcribe video / audio files (only if video files detected)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/transcribe.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "references_transcribe_step_2_5_transcribe_video_audio_files_only_if_video_files_detected",
+      "community": 13,
+      "norm_label": "step 2.5 - transcribe video / audio files (only if video files detected)"
+    },
+    {
+      "label": "update.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/update.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_update_md",
+      "community": 10,
+      "norm_label": "update.md"
+    },
+    {
+      "label": "graphify reference: incremental update and cluster-only",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/update.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "references_update_graphify_reference_incremental_update_and_cluster_only",
+      "community": 10,
+      "norm_label": "graphify reference: incremental update and cluster-only"
+    },
+    {
+      "label": "For --update (incremental re-extraction)",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/update.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "references_update_for_update_incremental_re_extraction",
+      "community": 10,
+      "norm_label": "for --update (incremental re-extraction)"
+    },
+    {
+      "label": "For --cluster-only",
+      "file_type": "document",
+      "source_file": ".claude/skills/graphify/references/update.md",
+      "source_location": "L171",
+      "_origin": "ast",
+      "id": "references_update_for_cluster_only",
+      "community": 10,
+      "norm_label": "for --cluster-only"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "home_cstralpt_noya_ai_agents_claude_md",
+      "community": 15,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "graphify",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "claude_graphify",
+      "community": 15,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme",
+      "community": 4,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Onboard your agent to CYFIN (operator guide)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "community": 4,
+      "norm_label": "onboard your agent to cyfin (operator guide)"
+    },
+    {
+      "label": "0. What you need",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "readme_0_what_you_need",
+      "community": 4,
+      "norm_label": "0. what you need"
+    },
+    {
+      "label": "1. Install the Byreal CLI",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "readme_1_install_the_byreal_cli",
+      "community": 4,
+      "norm_label": "1. install the byreal cli"
+    },
+    {
+      "label": "2. Copy a policy template",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "readme_2_copy_a_policy_template",
+      "community": 4,
+      "norm_label": "2. copy a policy template"
+    },
+    {
+      "label": "3. Emit telemetry in CYFIN's format",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "readme_3_emit_telemetry_in_cyfin_s_format",
+      "community": 4,
+      "norm_label": "3. emit telemetry in cyfin's format"
+    },
+    {
+      "label": "3b. (Optional) Real on-chain trading on Mantle Sepolia \u2014 `--venue mantle`",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "readme_3b_optional_real_on_chain_trading_on_mantle_sepolia_venue_mantle",
+      "community": 4,
+      "norm_label": "3b. (optional) real on-chain trading on mantle sepolia \u2014 `--venue mantle`"
+    },
+    {
+      "label": "4. Register via the UX",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L83",
+      "_origin": "ast",
+      "id": "readme_4_register_via_the_ux",
+      "community": 4,
+      "norm_label": "4. register via the ux"
+    },
+    {
+      "label": "5. Watch the passport populate",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "_origin": "ast",
+      "id": "readme_5_watch_the_passport_populate",
+      "community": 4,
+      "norm_label": "5. watch the passport populate"
+    },
+    {
+      "label": "Acceptance bar",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L100",
+      "_origin": "ast",
+      "id": "readme_acceptance_bar",
+      "community": 4,
+      "norm_label": "acceptance bar"
+    },
+    {
+      "label": "Notes",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L106",
+      "_origin": "ast",
+      "id": "readme_notes",
+      "community": 4,
+      "norm_label": "notes"
     }
   ],
   "links": [
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": ".claude/settings.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_settings_json",
+      "target": "claude_settings_hooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/settings.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "claude_settings_hooks",
+      "target": "claude_settings_hooks_pretooluse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "athena/agent.json",
       "source_location": "L4",
       "weight": 1.0,
-      "source": "athena_agent",
+      "source": "home_cstralpt_noya_ai_agents_athena_agent_json",
       "target": "athena_agent_mandate",
       "confidence_score": 1.0
     },
@@ -331,7 +1231,7 @@
       "source_file": "athena/agent.json",
       "source_location": "L2",
       "weight": 1.0,
-      "source": "athena_agent",
+      "source": "home_cstralpt_noya_ai_agents_athena_agent_json",
       "target": "athena_agent_name",
       "confidence_score": 1.0
     },
@@ -341,7 +1241,7 @@
       "source_file": "athena/agent.json",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "athena_agent",
+      "source": "home_cstralpt_noya_ai_agents_athena_agent_json",
       "target": "athena_agent_profile",
       "confidence_score": 1.0
     },
@@ -351,7 +1251,7 @@
       "source_file": "athena/agent.json",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "athena_agent",
+      "source": "home_cstralpt_noya_ai_agents_athena_agent_json",
       "target": "athena_agent_strategy",
       "confidence_score": 1.0
     },
@@ -361,7 +1261,7 @@
       "source_file": "athena/agent.json",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "athena_agent",
+      "source": "home_cstralpt_noya_ai_agents_athena_agent_json",
       "target": "athena_agent_venue",
       "confidence_score": 1.0
     },
@@ -371,9 +1271,9 @@
       "source_file": "athena/agent.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "athena_agent_mandate",
-      "target": "athena_agent_mandate_max_size",
-      "confidence_score": 1.0
+      "target": "athena_agent_mandate_max_size"
     },
     {
       "relation": "contains",
@@ -381,9 +1281,9 @@
       "source_file": "athena/agent.json",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "athena_agent_mandate",
-      "target": "athena_agent_mandate_max_slippage_bps",
-      "confidence_score": 1.0
+      "target": "athena_agent_mandate_max_slippage_bps"
     },
     {
       "relation": "contains",
@@ -391,9 +1291,9 @@
       "source_file": "athena/agent.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "athena_agent_mandate",
-      "target": "athena_agent_mandate_whitelist",
-      "confidence_score": 1.0
+      "target": "athena_agent_mandate_whitelist"
     },
     {
       "relation": "contains",
@@ -401,7 +1301,7 @@
       "source_file": "icarus/agent.json",
       "source_location": "L4",
       "weight": 1.0,
-      "source": "icarus_agent",
+      "source": "home_cstralpt_noya_ai_agents_icarus_agent_json",
       "target": "icarus_agent_mandate",
       "confidence_score": 1.0
     },
@@ -411,7 +1311,7 @@
       "source_file": "icarus/agent.json",
       "source_location": "L2",
       "weight": 1.0,
-      "source": "icarus_agent",
+      "source": "home_cstralpt_noya_ai_agents_icarus_agent_json",
       "target": "icarus_agent_name",
       "confidence_score": 1.0
     },
@@ -421,7 +1321,7 @@
       "source_file": "icarus/agent.json",
       "source_location": "L11",
       "weight": 1.0,
-      "source": "icarus_agent",
+      "source": "home_cstralpt_noya_ai_agents_icarus_agent_json",
       "target": "icarus_agent_note",
       "confidence_score": 1.0
     },
@@ -431,7 +1331,7 @@
       "source_file": "icarus/agent.json",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "icarus_agent",
+      "source": "home_cstralpt_noya_ai_agents_icarus_agent_json",
       "target": "icarus_agent_profile",
       "confidence_score": 1.0
     },
@@ -441,7 +1341,7 @@
       "source_file": "icarus/agent.json",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "icarus_agent",
+      "source": "home_cstralpt_noya_ai_agents_icarus_agent_json",
       "target": "icarus_agent_strategy",
       "confidence_score": 1.0
     },
@@ -451,7 +1351,7 @@
       "source_file": "icarus/agent.json",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "icarus_agent",
+      "source": "home_cstralpt_noya_ai_agents_icarus_agent_json",
       "target": "icarus_agent_venue",
       "confidence_score": 1.0
     },
@@ -461,9 +1361,9 @@
       "source_file": "icarus/agent.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icarus_agent_mandate",
-      "target": "icarus_agent_mandate_max_size",
-      "confidence_score": 1.0
+      "target": "icarus_agent_mandate_max_size"
     },
     {
       "relation": "contains",
@@ -471,9 +1371,9 @@
       "source_file": "icarus/agent.json",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icarus_agent_mandate",
-      "target": "icarus_agent_mandate_max_slippage_bps",
-      "confidence_score": 1.0
+      "target": "icarus_agent_mandate_max_slippage_bps"
     },
     {
       "relation": "contains",
@@ -481,9 +1381,9 @@
       "source_file": "icarus/agent.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "icarus_agent_mandate",
-      "target": "icarus_agent_mandate_whitelist",
-      "confidence_score": 1.0
+      "target": "icarus_agent_mandate_whitelist"
     },
     {
       "relation": "imports",
@@ -492,9 +1392,9 @@
       "source_file": "runner.py",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner",
-      "target": "random",
-      "confidence_score": 1.0
+      "target": "random"
     },
     {
       "relation": "contains",
@@ -502,9 +1402,9 @@
       "source_file": "runner.py",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner",
-      "target": "runner_byreal_available",
-      "confidence_score": 1.0
+      "target": "runner_byreal_available"
     },
     {
       "relation": "contains",
@@ -512,8 +1412,28 @@
       "source_file": "runner.py",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner",
-      "target": "runner_byreal_pool_liquidity",
+      "target": "runner_byreal_pool_liquidity"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_ensure_approval",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_load_env",
       "confidence_score": 1.0
     },
     {
@@ -522,8 +1442,28 @@
       "source_file": "runner.py",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner",
-      "target": "runner_main",
+      "target": "runner_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_mantle_venue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L126",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_nonce",
       "confidence_score": 1.0
     },
     {
@@ -532,8 +1472,28 @@
       "source_file": "runner.py",
       "source_location": "L90",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner",
-      "target": "runner_run",
+      "target": "runner_run"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L165",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_run_mantle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_send",
       "confidence_score": 1.0
     },
     {
@@ -542,8 +1502,18 @@
       "source_file": "runner.py",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner",
-      "target": "runner_sim_fill",
+      "target": "runner_sim_fill"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "runner",
+      "target": "runner_swap_leg",
       "confidence_score": 1.0
     },
     {
@@ -552,17 +1522,17 @@
       "source_file": "runner.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_rationale_1",
-      "target": "runner",
-      "confidence_score": 1.0
+      "target": "runner"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "runner.py",
-      "source_location": "L103",
+      "source_location": "L318",
       "weight": 1.0,
-      "source": "runner_rationale_103",
+      "source": "runner_rationale_318",
       "target": "runner",
       "confidence_score": 1.0
     },
@@ -573,9 +1543,9 @@
       "source_file": "runner.py",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_byreal_pool_liquidity",
-      "target": "runner_byreal_available",
-      "confidence_score": 1.0
+      "target": "runner_byreal_available"
     },
     {
       "relation": "calls",
@@ -584,17 +1554,17 @@
       "source_file": "runner.py",
       "source_location": "L143",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_main",
-      "target": "runner_byreal_available",
-      "confidence_score": 1.0
+      "target": "runner_byreal_available"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "runner.py",
-      "source_location": "L35",
+      "source_location": "L37",
       "weight": 1.0,
-      "source": "runner_rationale_35",
+      "source": "runner_rationale_37",
       "target": "runner_byreal_pool_liquidity",
       "confidence_score": 1.0
     },
@@ -605,17 +1575,243 @@
       "source_file": "runner.py",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_run",
-      "target": "runner_byreal_pool_liquidity",
+      "target": "runner_byreal_pool_liquidity"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "runner_run_mantle",
+      "target": "runner_load_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L184",
+      "weight": 1.0,
+      "source": "runner_run_mantle",
+      "target": "runner_mantle_venue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "runner_ensure_approval",
+      "target": "runner_nonce",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "runner_nonce",
+      "target": "runner_nonce_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "source": "runner_nonce",
+      "target": "runner_nonce_take",
       "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "runner.py",
-      "source_location": "L53",
+      "source_location": "L127",
       "weight": 1.0,
-      "source": "runner_rationale_53",
+      "source": "runner_rationale_127",
+      "target": "runner_nonce",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "runner_run_mantle",
+      "target": "runner_nonce",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "runner_send",
+      "target": "runner_nonce",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "runner_swap_leg",
+      "target": "runner_nonce",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "runner_send",
+      "target": "runner_nonce_take",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "runner_ensure_approval",
+      "target": "runner_send",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L159",
+      "weight": 1.0,
+      "source": "runner_swap_leg",
+      "target": "runner_send",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "runner_run_mantle",
+      "target": "runner_ensure_approval",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L157",
+      "weight": 1.0,
+      "source": "runner_rationale_157",
+      "target": "runner_swap_leg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L225",
+      "weight": 1.0,
+      "source": "runner_run_mantle",
+      "target": "runner_swap_leg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L361",
+      "weight": 1.0,
+      "source": "runner_main",
+      "target": "runner_run_mantle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L166",
+      "weight": 1.0,
+      "source": "runner_rationale_166",
+      "target": "runner_run_mantle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L165",
+      "weight": 1.0,
+      "source": "runner_run_mantle",
+      "target": "path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "runner_run_mantle",
+      "target": "random",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L141",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "runner_main",
+      "target": "path"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "runner_run",
+      "target": "path"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "runner.py",
+      "source_location": "L268",
+      "weight": 1.0,
+      "source": "runner_rationale_268",
       "target": "runner_sim_fill",
       "confidence_score": 1.0
     },
@@ -626,9 +1822,9 @@
       "source_file": "runner.py",
       "source_location": "L106",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_run",
-      "target": "runner_sim_fill",
-      "confidence_score": 1.0
+      "target": "runner_sim_fill"
     },
     {
       "relation": "references",
@@ -637,9 +1833,9 @@
       "source_file": "runner.py",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_sim_fill",
-      "target": "random",
-      "confidence_score": 1.0
+      "target": "random"
     },
     {
       "relation": "calls",
@@ -648,9 +1844,9 @@
       "source_file": "runner.py",
       "source_location": "L91",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_run",
-      "target": "random",
-      "confidence_score": 1.0
+      "target": "random"
     },
     {
       "relation": "calls",
@@ -659,33 +1855,620 @@
       "source_file": "runner.py",
       "source_location": "L142",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "runner_main",
-      "target": "runner_run",
+      "target": "runner_run"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_claude_md",
+      "target": "claude_claude_graphify",
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
-      "context": "return_type",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "runner.py",
-      "source_location": "L90",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L7",
       "weight": 1.0,
-      "source": "runner_run",
-      "target": "path",
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_skill_md",
+      "target": "graphify_skill_graphify",
       "confidence_score": 1.0
     },
     {
-      "relation": "calls",
-      "context": "call",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "runner.py",
-      "source_location": "L141",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L598",
       "weight": 1.0,
-      "source": "runner_main",
-      "target": "path",
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_for_graphify_add_and_watch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L586",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_for_graphify_query",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L604",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_for_the_commit_hook_and_native_claude_md_integration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L580",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_for_update_and_cluster_only",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L610",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_honesty_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L562",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_interpreter_guard_for_subcommands",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_usage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_what_graphify_is_for",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "graphify_skill_graphify",
+      "target": "graphify_skill_what_you_must_do_when_invoked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_0_github_repos_and_multi_path_merge_only_if_a_url_or_several_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_1_ensure_graphify_is_installed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_2_5_video_and_audio_only_if_video_files_detected",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_2_detect_files",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_3_extract_entities_and_relationships",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L369",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_4_build_graph_cluster_analyze_generate_outputs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_5_label_communities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L461",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_6_generate_obsidian_vault_opt_in_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L487",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_step_9_save_manifest_update_cost_tracker_clean_up_and_report",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L481",
+      "weight": 1.0,
+      "source": "graphify_skill_what_you_must_do_when_invoked",
+      "target": "graphify_skill_steps_6b_8_wiki_neo4j_svg_graphml_mcp_benchmark_only_on_their_flags",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "graphify_skill_step_3_extract_entities_and_relationships",
+      "target": "graphify_skill_part_a_structural_extraction_for_code_files",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L190",
+      "weight": 1.0,
+      "source": "graphify_skill_step_3_extract_entities_and_relationships",
+      "target": "graphify_skill_part_b_semantic_extraction_parallel_subagents",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/SKILL.md",
+      "source_location": "L335",
+      "weight": 1.0,
+      "source": "graphify_skill_step_3_extract_entities_and_relationships",
+      "target": "graphify_skill_part_c_merge_ast_semantic_into_final_extraction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/add-watch.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_add_watch_md",
+      "target": "references_add_watch_graphify_reference_add_a_url_and_watch_a_folder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/add-watch.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "references_add_watch_graphify_reference_add_a_url_and_watch_a_folder",
+      "target": "references_add_watch_for_graphify_add",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/add-watch.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "references_add_watch_graphify_reference_add_a_url_and_watch_a_folder",
+      "target": "references_add_watch_for_watch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_exports_md",
+      "target": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "target": "references_exports_step_6b_wiki_only_if_wiki_flag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "target": "references_exports_step_7_neo4j_export_only_if_neo4j_or_neo4j_push_flag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "target": "references_exports_step_7b_svg_export_only_if_svg_flag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "target": "references_exports_step_7c_graphml_export_only_if_graphml_flag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "target": "references_exports_step_7d_mcp_server_only_if_mcp_flag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/exports.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "references_exports_graphify_reference_extra_exports_and_benchmark",
+      "target": "references_exports_step_8_token_reduction_benchmark_only_if_total_words_5000",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/extraction-spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_extraction_spec_md",
+      "target": "references_extraction_spec_graphify_reference_extraction_subagent_prompt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/github-and-merge.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_github_and_merge_md",
+      "target": "references_github_and_merge_graphify_reference_github_clone_and_cross_repo_merge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/github-and-merge.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "references_github_and_merge_graphify_reference_github_clone_and_cross_repo_merge",
+      "target": "references_github_and_merge_step_0_clone_github_repo_s_only_if_a_github_url_was_given",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/hooks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_hooks_md",
+      "target": "references_hooks_graphify_reference_commit_hook_and_native_claude_md_integration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/hooks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "references_hooks_graphify_reference_commit_hook_and_native_claude_md_integration",
+      "target": "references_hooks_for_git_commit_hook",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/hooks.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "references_hooks_graphify_reference_commit_hook_and_native_claude_md_integration",
+      "target": "references_hooks_for_native_claude_md_integration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_query_md",
+      "target": "references_query_graphify_reference_query_path_explain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "references_query_graphify_reference_query_path_explain",
+      "target": "references_query_for_graphify_explain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "references_query_graphify_reference_query_path_explain",
+      "target": "references_query_for_graphify_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "references_query_graphify_reference_query_path_explain",
+      "target": "references_query_step_0_constrained_query_expansion_required_before_traversal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/query.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "references_query_graphify_reference_query_path_explain",
+      "target": "references_query_step_1_traversal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/transcribe.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_transcribe_md",
+      "target": "references_transcribe_graphify_reference_transcribe_video_and_audio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/transcribe.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "references_transcribe_graphify_reference_transcribe_video_and_audio",
+      "target": "references_transcribe_step_2_5_transcribe_video_audio_files_only_if_video_files_detected",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/update.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_skills_graphify_references_update_md",
+      "target": "references_update_graphify_reference_incremental_update_and_cluster_only",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/update.md",
+      "source_location": "L171",
+      "weight": 1.0,
+      "source": "references_update_graphify_reference_incremental_update_and_cluster_only",
+      "target": "references_update_for_cluster_only",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/graphify/references/update.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "references_update_graphify_reference_incremental_update_and_cluster_only",
+      "target": "references_update_for_update_incremental_re_extraction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_cstralpt_noya_ai_agents_claude_md",
+      "target": "claude_graphify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "target": "readme_0_what_you_need",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "target": "readme_1_install_the_byreal_cli",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "target": "readme_2_copy_a_policy_template",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "target": "readme_3_emit_telemetry_in_cyfin_s_format",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "target": "readme_4_register_via_the_ux",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "target": "readme_5_watch_the_passport_populate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "readme_onboard_your_agent_to_cyfin_operator_guide",
+      "target": "readme_acceptance_bar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "readme_3_emit_telemetry_in_cyfin_s_format",
+      "target": "readme_3b_optional_real_on_chain_trading_on_mantle_sepolia_venue_mantle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "readme_acceptance_bar",
+      "target": "readme_notes",
       "confidence_score": 1.0
     }
   ],
-  "hyperedges": [],
-  "built_at_commit": "df2f15a1101c81c27573d8a96c2b517ba4be49ad"
+  "hyperedges": []
 }

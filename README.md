@@ -55,6 +55,31 @@ When `byreal-cli` is installed, the runner pulls **real Byreal pool liquidity** 
 no funds needed) into `venue_liquidity_usd` → `strategyCap`. Execution stays simulated until you wire a
 funded `swap … --confirm -o json` (then map the raw fill through `normalize_byreal_fill`).
 
+### 3b. (Optional) Real on-chain trading on Mantle Sepolia — `--venue mantle`
+Byreal is the production venue (Solana CLMM), but for a **fully on-chain testnet demo on the same
+chain as the passports**, the runner can execute *real* swaps against `CyfinTestPool` — a minimal
+constant-product AMM deployed to Mantle Sepolia (5003) by
+`contracts/script/DeployTestVenue.s.sol` (addresses in `deployments/mantle-sepolia.json` →
+`testVenue`). Every fill is then backed by a verifiable Mantle tx with **real price impact, gas, and
+realized round-trip PnL** — not a simulation.
+
+```bash
+# needs web3 -> run with the offchain venv; reads MANTLE_RPC + DEPLOYER_PRIVATE_KEY from offchain/.env
+offchain/.venv/bin/python agents/runner.py athena --venue mantle -n 30
+offchain/.venv/bin/python agents/runner.py icarus --venue mantle -n 30 --breach
+```
+
+- **athena** trades the whitelisted **SOL/USDC** pool, sized within `size_cap` → low slippage, clean.
+- **icarus** trades **oversized** (size > `size_cap`); with `--breach` its first fill hits the
+  **non-whitelisted DOGE/USDC** pool → a real on-chain mandate breach (`critical_violation=true`).
+- `venue_liquidity_usd` is the pool's **real reserves**; the canonical fill schema and the whole
+  scorer pipeline are unchanged, so `score_agent` / `run_mantle.py` score these real fills exactly
+  as they score simulated ones.
+
+> **Demo simplification:** both agents trade from the single funded `DEPLOYER_PRIVATE_KEY`. In
+> production each operator runs their own keys/venue — CYFIN never holds either (see Notes). The
+> default `--venue sim` path is untouched, so the scripted demo numbers remain reproducible.
+
 ## 4. Register via the UX
 Open the web app → **“+ Register your agent”** (`/register`):
 connect wallet → enter the metadata above + your ERC-8004 id → **stake MNT** → `registry.register`.
